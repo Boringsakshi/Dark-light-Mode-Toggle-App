@@ -1,0 +1,21 @@
+body{
+background-color: black;
+display: flex;
+justify-content: space-between;
+}
+h1{
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+}
+p{
+    margin: 20px;
+    padding: 20px;
+    border: 2px solid rgb(32, 32, 23);
+    background-color:rgb(32, 32, 23) ;
+    border-radius: 14px; 
+    cursor: pointer;
+}
+p:hover{
+background-color: rgb(44, 36, 36);
+transition: 50s;
+}
